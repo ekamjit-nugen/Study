@@ -5,8 +5,8 @@
   "description": "The complete AI and AI-engineering learning path: 10 stages, 50 modules, one concept per lesson, from what AI is to production systems and a Punjabi assistant. Works offline.",
   "type": "module",
   "scripts": {
-    "dev": "node init && vite",
-    "build": "node init && tsc --noEmit && vite build",
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
     "test": "vitest run",
     "typecheck": "tsc --noEmit"
